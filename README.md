@@ -4,7 +4,7 @@ Drives a servo through pullback, launch, damped bounce and return for the Slings
 
 [Hot Shot on mini-fair](https://mini-fair.com/en/model/hot-shot/)
 
-[Building instructions](https://mini-fair.com/wp-content/uploads/2025/11/Anleitung_HotShot.pdf) · [Wiring diagram](https://mini-fair.com/wp-content/uploads/2025/11/wiring_HotShot.pdf) · [STL files on Cults3D](https://cults3d.com/en/3d-model/game/3d-printable-hully-gully-ride-ho-scale](https://cults3d.com/en/3d-model/game/3d-printable-hot-shot-ride-ho-scale-slingshot-bungee-ride)
+[Building instructions](https://mini-fair.com/wp-content/uploads/2025/11/Anleitung_HotShot.pdf) · [Wiring diagram](https://mini-fair.com/wp-content/uploads/2025/11/wiring_HotShot.pdf) · [STL files on Cults3D](https://cults3d.com/en/3d-model/game/3d-printable-hot-shot-ride-ho-scale-slingshot-bungee-ride)
 
 ## Build and upload
 
